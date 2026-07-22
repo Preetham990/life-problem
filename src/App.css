@@ -1,0 +1,233 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+
+  background: linear-gradient(
+    135deg,
+    #0f2027,
+    #203a43,
+    #2c5364
+  );
+}
+
+.card {
+  width: 100%;
+  max-width: 550px;
+  padding: 50px 40px;
+
+  text-align: center;
+  border-radius: 25px;
+
+  animation: showCard 0.5s ease;
+}
+
+/* FIRST QUESTION */
+
+.first-card {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+
+  backdrop-filter: blur(15px);
+
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+}
+
+/* SECOND QUESTION */
+
+.second-card {
+  background: linear-gradient(
+    135deg,
+    #ffffff,
+    #e8f5e9
+  );
+
+  border: 3px solid #00c853;
+
+  box-shadow:
+    0 0 30px rgba(0, 200, 83, 0.3),
+    0 20px 50px rgba(0, 0, 0, 0.4);
+}
+
+.card h1 {
+  font-size: 32px;
+  margin: 20px 0 10px;
+}
+
+/* First question text */
+
+.first-card h1 {
+  color: white;
+}
+
+/* Second question text */
+
+.second-card h1 {
+  color: #163020;
+}
+
+/* QUESTION NUMBER */
+
+.question-number {
+  display: inline-block;
+
+  padding: 8px 18px;
+
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+
+  border-radius: 50px;
+
+  font-size: 14px;
+  font-weight: bold;
+
+  letter-spacing: 1px;
+}
+
+.second-number {
+  background: #00c853;
+  color: white;
+}
+
+/* ICON */
+
+.icon {
+  font-size: 65px;
+  margin-top: 25px;
+}
+
+.second-icon {
+  animation: bounce 1.5s infinite;
+}
+
+/* SUBTITLE */
+
+.subtitle {
+  margin-bottom: 35px;
+  color: #cccccc;
+}
+
+.second-card .subtitle {
+  color: #555;
+}
+
+/* BUTTONS */
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+button {
+  min-width: 130px;
+  padding: 14px 25px;
+
+  border: none;
+  border-radius: 50px;
+
+  font-size: 17px;
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.yes-btn {
+  background: #00c853;
+  color: white;
+}
+
+.no-btn {
+  background: #ff1744;
+  color: white;
+}
+
+button:hover {
+  transform: translateY(-5px);
+}
+
+/* FINAL PAGE */
+
+.final-card {
+  background: white;
+
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+}
+
+.final-card h1 {
+  color: #222;
+  font-size: 42px;
+}
+
+.final-icon {
+  font-size: 90px;
+}
+
+.final-text {
+  color: #666;
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.restart-btn {
+  background: #203a43;
+  color: white;
+}
+
+/* ANIMATIONS */
+
+@keyframes showCard {
+  from {
+    opacity: 0;
+    transform: scale(0.8) translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes bounce {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 500px) {
+  .card {
+    padding: 40px 20px;
+  }
+
+  .card h1 {
+    font-size: 25px;
+  }
+
+  .buttons {
+    flex-direction: column;
+  }
+
+  button {
+    width: 100%;
+  }
+}
